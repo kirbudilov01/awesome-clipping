@@ -19,7 +19,7 @@ Short-form video editing, distribution, and performance-based creator campaigns.
 - [SideShift](https://sideshift.app/) - Creator marketplace and campaign management platform for sourcing UGC, reviewing content, tracking results, and paying creators.
 - [ViewsBase](https://viewsbase.com/) - Creator post tracking and payout calculations for TikTok, Instagram, and YouTube Shorts; brands pay creators themselves, and the software never holds or sends money.
 - [Vyro](https://vyro.com/) - Campaign platform where creators find briefs, submit social posts, track view-based earnings, and withdraw approved rewards.
-- [WANT2VIEW](https://want2view.com/) - Short-video distribution network where brands pay $1 per 1,000 verified views for clipping, AI creative and UGC that creators publish on their own YouTube Shorts, TikTok and Reels channels.
+- [WANT2VIEW](https://want2view.com/) - Short-video distribution network where brands pay $1 per 1,000 verified views for clipping, AI creative and UGC that creators publish on their own channels, YouTube Shorts first.
 
 ## AI clipping tools
 
